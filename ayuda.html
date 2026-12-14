@@ -1,0 +1,112 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8"/>
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Lidia García"/>
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026"/>
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0"/>
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="icon" href="multimedia/iconoweb.ico"/>
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css"/>
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css"/>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a title="Inicio de la página" href="index.html">Inicio</a>
+            <a title="Información sobre un ciclista" href="ciclista.html">Ciclista</a>
+            <a title="Información sobre un equipo" href="equipo.html">Equipo</a>
+            <a title="Información sobre una etapa" href="etapa.html">Etapa</a>
+            <a title="Información sobre la meteorología" href="meteorologia.html">Meteorología</a>
+            <a title="Clasificaciones de la vuelta" href="php/clasificaciones.php">Clasificaciones</a>
+            <a title="Juegos relacionados a la vuelta ciclista" href="juegos.html">Juegos</a>
+            <a aria-current="page" title="Información de ayuda para utilizar la página" href="ayuda.html">Ayuda</a>
+        </nav>
+    </header>
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16"/></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…"/>
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16"/>Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a title="Inicio de la página" href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Ayuda</h2>
+        <section>
+            <h3>Inicio</h3>
+            <p>En este apartado se muestra un carrusel de imagenes de La Vuelta 2026 en un
+                carrusel que cambia de foto automaticamente.
+            </p>
+        </section>
+        <section>
+            <h3>Ciclista</h3>
+            <p>En este apartado se muestra información sobre el ciclista Paul Ourselin, incluyendose
+                videos y audio disponibles para reproducir.
+            </p>
+        </section>
+        <section>
+            <h3>Equipo</h3>
+            <p>En este apartado se muestra la información del equipo Cofidis, como por ejemplo
+                los integrantes de este.
+            </p>
+        </section>
+        <section>
+            <h3>Etapa</h3>
+            <p>En este apartado se carga el archivo XML de una etapa (por ejemplo, la etapa 13 entre Almuñécar y Loja).
+                Al seleccionarlo se muestran sus datos generales, las clasificaciones, el contenido multimedia,
+                el gráfico de altimetría y un mapa dinámico con el recorrido.
+            </p>
+        </section>
+        <section>
+            <h3>Meteorología</h3>
+            <p>Aquí se muestra el tiempo y las horas de sol en la ciudad de Almuñécar,
+                y también datos sobre la ciudad.
+            </p>
+        </section>
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>En este apartado se muestran las clasificaciones de la última etapa disponible: la clasificación de la etapa,
+                la clasificación general individual y la clasificación general por equipos.
+                Los datos se obtienen de la base de datos de la aplicación.
+            </p>
+        </section>
+        <section>
+            <h3>Juegos</h3>
+            <p>En este apartado hay un cuestionario sobre una de las etapas de la Vuelta Ciclista 2026. Hay distintos
+                tipos de preguntas para poner a prueba tus conocimientos.
+            </p>
+        </section>
+        <section>
+            <h3>Ayuda</h3>
+            <p>Este apartado sirve para que entiendas el funcionamiento de la página web
+                y cada uno de sus apartados.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lidia García</p>
+        <address>
+            <a href="mailto:UO306108@uniovi.es">UO306108@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

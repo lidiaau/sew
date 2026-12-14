@@ -1,0 +1,180 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8"/>
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Lidia García"/>
+    <meta name="description" content="Documento juegos.html del proyecto LaVuelta2026"/>
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0"/>
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="icon" href="multimedia/iconoweb.ico"/>
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css"/>
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css"/>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+
+    <script src="js/formulario.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a title="Inicio de la página" href="index.html">Inicio</a>
+            <a title="Información sobre un ciclista" href="ciclista.html">Ciclista</a>
+            <a title="Información sobre un equipo" href="equipo.html">Equipo</a>
+            <a title="Información sobre una etapa" href="etapa.html">Etapa</a>
+            <a title="Información sobre la meteorología" href="meteorologia.html">Meteorología</a>
+            <a title="Clasificaciones de la vuelta" href="php/clasificaciones.php">Clasificaciones</a>
+            <a aria-current="page" title="Juegos relacionados a la vuelta ciclista" href="juegos.html">Juegos</a>
+            <a title="Información de ayuda para utilizar la página" href="ayuda.html">Ayuda</a>
+        </nav>
+    </header>
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16"/></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…"/>
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16"/>Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a title="Inicio de la página" href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Juegos</h2>
+        <h3>¿Conoces la etapa?</h3>
+        <p>El juego consiste en 10 preguntas sobre la información de la etapa</p>
+        <form>
+            <fieldset>
+                <legend>Almuñécar - Loja</legend>
+                <p>
+                    <label for="p1">Nº de la etapa:</label>
+                    <input id="p1" name="numero-etapa" type="number" min="1" max="21"/>
+                </p>
+                <p>
+                    <label for="p2">Fecha de la etapa:</label>
+                    <input id="p2" name="fecha" type="date" min="2026-01-01" max="2026-12-31"/>
+                </p>
+                <p>
+                    <label for="p3">Lugar de salida:</label>
+                    <select id="p3" name="salida">
+                        <option>Mónaco</option>
+                        <option>Gruissan-Aude</option>
+                        <option>Andorra La Vella</option>
+                        <option>Falset-Costa Daurada</option>
+                        <option>Alcossebre</option>
+                        <option>Vall D’Alba</option>
+                        <option>Puçol</option>
+                        <option>La Vila Joiosa-Villajoyosa</option>
+                        <option>Alcaraz</option>
+                        <option>Cartagena</option>
+                        <option>Vera</option>
+                        <option>Almuñécar</option>
+                        <option>Jaén</option>
+                        <option>Palma del Río</option>
+                        <option>Cortegana</option>
+                        <option>Dos Hermanas</option>
+                        <option>El Puerto de Santa María</option>
+                        <option>Vélez-Málaga</option>
+                        <option>La Calahorra</option>
+                        <option>Carrefour Granada</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="p4">Lugar de llegada:</label>
+                    <select id="p4" name="llegada">
+                        <option>Mónaco</option>
+                        <option>Manosque</option>
+                        <option>Font Romeu</option>
+                        <option>Andorra La Vella</option>
+                        <option>Roquetes-Tierres de L’Ebre</option>
+                        <option>Castelló</option>
+                        <option>Aramón Valdelinares</option>
+                        <option>Xeraco</option>
+                        <option>Alto de Aitana-Costa Blanca</option>
+                        <option>Elche de la Sierra</option>
+                        <option>Lorca</option>
+                        <option>Calar Alto</option>
+                        <option>Loja</option>
+                        <option>Sierra de la Pandera</option>
+                        <option>Córdoba</option>
+                        <option>La Rábida-Palos de la Frontera</option>
+                        <option>Sevilla</option>
+                        <option>Jerez de la Frontera</option>
+                        <option>Peñas Blancas-Estepona</option>
+                        <option>Collado del Alguacil</option>
+                        <option>Granada</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="p5">Tipo de etapa:</label>
+                    <select id="p5" name="tipo">
+                        <option>Llana</option>
+                        <option>Media montaña</option>
+                        <option>Montaña</option>
+                        <option>Contrarreloj individual</option>
+                        <option>Contrarreloj por equipos</option>
+                    </select>
+                </p>
+                <p>
+                    <label>Hitos en la etapa:</label>
+                    <br>
+                    <input id="p6a" type="radio" name="hitos" value="puerto-montana"/>
+                    <label for="p6a">Puerto de montaña</label>
+                    <br>
+                    <input id="p6b" type="radio" name="hitos" value="puerto-especial"/>
+                    <label for="p6b">Puerto categoría especial</label>
+                    <br>
+                    <input id="p6c" type="radio" name="hitos" value="sprint-intermedio"/>
+                    <label for="p6c">Sprint intermedio</label>
+                    <br>
+                    <input id="p6d" type="radio" name="hitos" value="sprint-bonificado"/>
+                    <label for="p6d">Sprint bonificado</label>
+                    <br>
+                    <input id="p6e" type="radio" name="hitos" value="sin-hitos"/>
+                    <label for="p6e">Sin hitos</label>
+                </p>
+                <p>
+                    <label for="p7">Dificultad del 1 al 10:</label>
+                    <input id="p7" name="dureza" type="range" min="1" max="10" step="1"/>
+                </p>
+                <p>
+                    <label for="p8">Longitud (km):</label>
+                    <input id="p8" name="longitud" type="number"/>
+                </p>
+                <p>
+                    <label for="p9">Desnivel acumulado:</label>
+                    <input id="p9" name="desnivel" type="number"/>
+                </p>
+                <p>
+                    <label for="p10">Descripción de la etapa:</label>
+                    <textarea id="p10" name="descripcion"></textarea>
+                </p>
+                <p>
+                    <label for="p11">Tu nombre:</label>
+                    <input id="p11" name="usuario" type="text"/>
+                </p>
+            </fieldset>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Lidia García</p>
+        <address>
+            <a href="mailto:UO306108@uniovi.es">UO306108@uniovi.es</a>
+        </address>
+    </footer>
+
+</body>
+</html>
